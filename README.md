@@ -1,2 +1,3 @@
 # DatAnal
-my first
+(my first)
+Repository for medical data analysis and Python learning
